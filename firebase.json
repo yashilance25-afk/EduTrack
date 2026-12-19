@@ -1,0 +1,1 @@
+{"firestore":{"rules":"firestore.rules"},"flutter":{"platforms":{"android":{"default":{"projectId":"edutrack-51fd2","appId":"1:944633362336:android:b33fd62bcd4ab22e6596c5","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"edutrack-51fd2","configurations":{"android":"1:944633362336:android:b33fd62bcd4ab22e6596c5"}}}}}}
